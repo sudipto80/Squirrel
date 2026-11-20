@@ -292,11 +292,6 @@ Squirrel is open source and free to use. For enterprise support, training, or cu
 - Check the documentation for common solutions
 - Join discussions for best practices sharing
 
-## 🙏 Sponsors
-
-Special thanks to [Arest](https://www.arest.co.uk/) for supporting this project.
-
-<a href="https://www.arest.co.uk/"><img src="https://cdn.prod.website-files.com/67c4a817479d760fe28c99b2/67d830ee1e9da1094a69179a_arest%20logo.svg" width="200"/></img>
 
 ## 📄 License
 
